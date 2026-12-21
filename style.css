@@ -99,3 +99,60 @@ button.no {
   .content { padding: 25px 15px; }
   button { padding: 12px 18px; }
 }
+
+/* Fix birthday letter on mobile and desktop */
+#letter {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#letter .letter-window {
+  width: 100%;
+  max-width: 520px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#letter .letter-art {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+#letter .letter-background {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+#letter .letter-copy {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  #letter {
+    padding: 8px;
+  }
+
+  #letter .letter-window {
+    max-width: 100%;
+  }
+
+  #letter .letter-copy p {
+    font-size: clamp(10px, 3vw, 15px);
+    line-height: 1.4;
+  }
+}
